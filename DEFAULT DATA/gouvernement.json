@@ -1,0 +1,28 @@
+[
+  {
+    "model": "game.gouvernement",
+    "pk": 1,
+    "fields": {
+      "nom": "Chefferie",
+      "dogme_prerequis": 1,
+      "slots_militaire": 1,
+      "slots_economique": 1,
+      "slots_diplomatique": 0,
+      "slots_merveille": 0,
+      "bonus_description": "Premier gouvernement. +1 production par ville. Bonus standard pour débuter."
+    }
+  },
+  {
+    "model": "game.gouvernement",
+    "pk": 2,
+    "fields": {
+      "nom": "Autocratie",
+      "dogme_prerequis": 7,
+      "slots_militaire": 2,
+      "slots_economique": 1,
+      "slots_diplomatique": 1,
+      "slots_merveille": 0,
+      "bonus_description": "Gouvernement militaire. +10% force de combat pour toutes les unités. Maintenance militaire réduite de 25%."
+    }
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "model": "game.cartepolitique",
+    "pk": 1,
+    "fields": {
+      "nom": "Discipline",
+      "type_slot": "MILITAIRE",
+      "dogme_prerequis": 1,
+      "bonus_json": "{\"force_combat\": 5}",
+      "description": "+5 Force de combat pour toutes les unités militaires."
+    }
+  },
+  {
+    "model": "game.cartepolitique",
+    "pk": 2,
+    "fields": {
+      "nom": "Monumentalité",
+      "type_slot": "ECONOMIQUE",
+      "dogme_prerequis": 4,
+      "bonus_json": "{\"production_colons_pct\": 15, \"production_batisseurs_pct\": 15}",
+      "description": "+15% production pour les Colons et les Bâtisseurs."
+    }
+  },
+  {
+    "model": "game.cartepolitique",
+    "pk": 3,
+    "fields": {
+      "nom": "Caravansérail",
+      "type_slot": "ECONOMIQUE",
+      "dogme_prerequis": 5,
+      "bonus_json": "{\"or_routes_commerciales\": 2}",
+      "description": "+2 Or par route commerciale."
+    }
+  },
+  {
+    "model": "game.cartepolitique",
+    "pk": 4,
+    "fields": {
+      "nom": "Révélation divine",
+      "type_slot": "ECONOMIQUE",
+      "dogme_prerequis": 6,
+      "bonus_json": "{\"culture_batiments_religieux\": 2}",
+      "description": "+2 Culture pour chaque bâtiment religieux (Sanctuaire, Temple)."
+    }
+  },
+  {
+    "model": "game.cartepolitique",
+    "pk": 5,
+    "fields": {
+      "nom": "Warlord",
+      "type_slot": "MILITAIRE",
+      "dogme_prerequis": 7,
+      "bonus_json": "{\"force_combat\": 5, \"experience_unites\": 25}",
+      "description": "+5 Force de combat et +25% expérience pour toutes les unités."
+    }
+  },
+  {
+    "model": "game.cartepolitique",
+    "pk": 6,
+    "fields": {
+      "nom": "Mécénat",
+      "type_slot": "ECONOMIQUE",
+      "dogme_prerequis": 8,
+      "bonus_json": "{\"culture_par_tour\": 2}",
+      "description": "+2 Culture par tour."
+    }
+  },
+  {
+    "model": "game.cartepolitique",
+    "pk": 7,
+    "fields": {
+      "nom": "Pain et Jeux",
+      "type_slot": "ECONOMIQUE",
+      "dogme_prerequis": 9,
+      "bonus_json": "{\"bonheur_par_ville\": 1}",
+      "description": "+1 Bonheur par ville (réduit la pression d'influence ennemie)."
+    }
+  }
+]

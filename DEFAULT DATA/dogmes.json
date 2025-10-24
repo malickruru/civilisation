@@ -1,0 +1,119 @@
+[
+  {
+    "model": "game.dogme",
+    "pk": 1,
+    "fields": {
+      "nom": "Code de lois",
+      "ere": "ANTIQUE",
+      "cout_culture": 20,
+      "prerequis_1": null,
+      "prerequis_2": null,
+      "ordre_affichage": 1,
+      "description": "Débloque le gouvernement Chefferie et la carte Discipline."
+    }
+  },
+  {
+    "model": "game.dogme",
+    "pk": 2,
+    "fields": {
+      "nom": "Artisanat",
+      "ere": "ANTIQUE",
+      "cout_culture": 40,
+      "prerequis_1": null,
+      "prerequis_2": null,
+      "ordre_affichage": 2,
+      "description": "Débloque l'amélioration Atelier."
+    }
+  },
+  {
+    "model": "game.dogme",
+    "pk": 3,
+    "fields": {
+      "nom": "Religion ancienne",
+      "ere": "ANTIQUE",
+      "cout_culture": 40,
+      "prerequis_1": null,
+      "prerequis_2": null,
+      "ordre_affichage": 3,
+      "description": "Débloque le Sanctuaire."
+    }
+  },
+  {
+    "model": "game.dogme",
+    "pk": 4,
+    "fields": {
+      "nom": "Tradition",
+      "ere": "ANTIQUE",
+      "cout_culture": 40,
+      "prerequis_1": 1,
+      "prerequis_2": null,
+      "ordre_affichage": 4,
+      "description": "Débloque la carte Monumentalité pour produire plus rapidement Colons et Bâtisseurs."
+    }
+  },
+  {
+    "model": "game.dogme",
+    "pk": 5,
+    "fields": {
+      "nom": "Diplomatie étrangère",
+      "ere": "ANTIQUE",
+      "cout_culture": 60,
+      "prerequis_1": 1,
+      "prerequis_2": null,
+      "ordre_affichage": 5,
+      "description": "Débloque la carte Caravansérail pour augmenter les gains des routes commerciales."
+    }
+  },
+  {
+    "model": "game.dogme",
+    "pk": 6,
+    "fields": {
+      "nom": "Mystique",
+      "ere": "ANTIQUE",
+      "cout_culture": 50,
+      "prerequis_1": 3,
+      "prerequis_2": null,
+      "ordre_affichage": 6,
+      "description": "Débloque la carte Révélation divine pour augmenter la culture des bâtiments religieux."
+    }
+  },
+  {
+    "model": "game.dogme",
+    "pk": 7,
+    "fields": {
+      "nom": "Premiers empires",
+      "ere": "ANTIQUE",
+      "cout_culture": 70,
+      "prerequis_1": 5,
+      "prerequis_2": 4,
+      "ordre_affichage": 7,
+      "description": "Débloque le gouvernement Autocratie et la carte Warlord."
+    }
+  },
+  {
+    "model": "game.dogme",
+    "pk": 8,
+    "fields": {
+      "nom": "Drame et poésie",
+      "ere": "ANTIQUE",
+      "cout_culture": 110,
+      "prerequis_1": 7,
+      "prerequis_2": null,
+      "ordre_affichage": 8,
+      "description": "Débloque l'Amphithéâtre et la carte Mécénat."
+    }
+  },
+  {
+    "model": "game.dogme",
+    "pk": 9,
+    "fields": {
+      "nom": "Jeux et loisirs",
+      "ere": "ANTIQUE",
+      "cout_culture": 150,
+      "prerequis_1": 8,
+      "prerequis_2": null,
+      "ordre_affichage": 9,
+      "description": "Débloque l'Arène et la carte Pain et Jeux."
+    }
+  }
+]

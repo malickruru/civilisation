@@ -1,0 +1,210 @@
+[
+  {
+    "model": "game.technologie",
+    "pk": 1,
+    "fields": {
+      "nom": "Élevage",
+      "ere": "ANTIQUE",
+      "cout_science": 20,
+      "prerequis_1": null,
+      "prerequis_2": null,
+      "ordre_affichage": 1,
+      "description": "Débloque l'amélioration Camp et rend la ressource Chevaux visible."
+    }
+  },
+  {
+    "model": "game.technologie",
+    "pk": 2,
+    "fields": {
+      "nom": "Poterie",
+      "ere": "ANTIQUE",
+      "cout_science": 25,
+      "prerequis_1": null,
+      "prerequis_2": null,
+      "ordre_affichage": 2,
+      "description": "Débloque le Grenier et l'amélioration Ferme."
+    }
+  },
+  {
+    "model": "game.technologie",
+    "pk": 3,
+    "fields": {
+      "nom": "Taille de pierre",
+      "ere": "ANTIQUE",
+      "cout_science": 25,
+      "prerequis_1": null,
+      "prerequis_2": null,
+      "ordre_affichage": 3,
+      "description": "Débloque l'amélioration Carrière pour exploiter la pierre et le marbre."
+    }
+  },
+  {
+    "model": "game.technologie",
+    "pk": 4,
+    "fields": {
+      "nom": "Minage",
+      "ere": "ANTIQUE",
+      "cout_science": 25,
+      "prerequis_1": null,
+      "prerequis_2": null,
+      "ordre_affichage": 4,
+      "description": "Débloque l'amélioration Mine pour exploiter les collines."
+    }
+  },
+  {
+    "model": "game.technologie",
+    "pk": 5,
+    "fields": {
+      "nom": "Astrologie",
+      "ere": "ANTIQUE",
+      "cout_science": 50,
+      "prerequis_1": null,
+      "prerequis_2": null,
+      "ordre_affichage": 5,
+      "description": "Débloque le Sanctuaire, bâtiment religieux produisant de la culture."
+    }
+  },
+  {
+    "model": "game.technologie",
+    "pk": 6,
+    "fields": {
+      "nom": "Navigation à voile",
+      "ere": "ANTIQUE",
+      "cout_science": 50,
+      "prerequis_1": 2,
+      "prerequis_2": null,
+      "ordre_affichage": 6,
+      "description": "Débloque les unités navales Galère et le bâtiment Phare."
+    }
+  },
+  {
+    "model": "game.technologie",
+    "pk": 7,
+    "fields": {
+      "nom": "Irrigation",
+      "ere": "ANTIQUE",
+      "cout_science": 40,
+      "prerequis_1": 2,
+      "prerequis_2": null,
+      "ordre_affichage": 7,
+      "description": "Améliore les fermes pour produire +1 nourriture supplémentaire."
+    }
+  },
+  {
+    "model": "game.technologie",
+    "pk": 8,
+    "fields": {
+      "nom": "Taille des arcs",
+      "ere": "ANTIQUE",
+      "cout_science": 50,
+      "prerequis_1": 1,
+      "prerequis_2": null,
+      "ordre_affichage": 8,
+      "description": "Débloque l'unité Archer, première unité à distance."
+    }
+  },
+  {
+    "model": "game.technologie",
+    "pk": 9,
+    "fields": {
+      "nom": "Travail du bronze",
+      "ere": "ANTIQUE",
+      "cout_science": 60,
+      "prerequis_1": 4,
+      "prerequis_2": null,
+      "ordre_affichage": 9,
+      "description": "Débloque la Caserne, l'unité Lance et rend la ressource Fer visible."
+    }
+  },
+  {
+    "model": "game.technologie",
+    "pk": 10,
+    "fields": {
+      "nom": "Écriture",
+      "ere": "ANTIQUE",
+      "cout_science": 60,
+      "prerequis_1": 2,
+      "prerequis_2": null,
+      "ordre_affichage": 10,
+      "description": "Débloque la Bibliothèque et permet l'échange de ressources."
+    }
+  },
+  {
+    "model": "game.technologie",
+    "pk": 11,
+    "fields": {
+      "nom": "Roue",
+      "ere": "ANTIQUE",
+      "cout_science": 80,
+      "prerequis_1": 1,
+      "prerequis_2": null,
+      "ordre_affichage": 11,
+      "description": "Débloque l'unité Caravane pour établir des routes commerciales."
+    }
+  },
+  {
+    "model": "game.technologie",
+    "pk": 12,
+    "fields": {
+      "nom": "Maçonnerie",
+      "ere": "ANTIQUE",
+      "cout_science": 80,
+      "prerequis_1": 3,
+      "prerequis_2": null,
+      "ordre_affichage": 12,
+      "description": "Débloque les Murs antiques pour défendre vos villes."
+    }
+  },
+  {
+    "model": "game.technologie",
+    "pk": 13,
+    "fields": {
+      "nom": "Équitation",
+      "ere": "ANTIQUE",
+      "cout_science": 100,
+      "prerequis_1": 11,
+      "prerequis_2": null,
+      "ordre_affichage": 13,
+      "description": "Débloque l'unité Cavalier léger, rapide et mobile."
+    }
+  },
+  {
+    "model": "game.technologie",
+    "pk": 14,
+    "fields": {
+      "nom": "Monnaie",
+      "ere": "ANTIQUE",
+      "cout_science": 120,
+      "prerequis_1": 10,
+      "prerequis_2": null,
+      "ordre_affichage": 14,
+      "description": "Débloque le Marché qui produit de l'or et de l'influence."
+    }
+  },
+  {
+    "model": "game.technologie",
+    "pk": 15,
+    "fields": {
+      "nom": "Travail du fer",
+      "ere": "ANTIQUE",
+      "cout_science": 150,
+      "prerequis_1": 9,
+      "prerequis_2": null,
+      "ordre_affichage": 15,
+      "description": "Débloque l'unité Épéiste, puissante unité corps à corps."
+    }
+  },
+  {
+    "model": "game.technologie",
+    "pk": 16,
+    "fields": {
+      "nom": "Ingénierie",
+      "ere": "ANTIQUE",
+      "cout_science": 170,
+      "prerequis_1": 11,
+      "prerequis_2": 12,
+      "ordre_affichage": 16,
+      "description": "Débloque l'Aqueduc et la Catapulte pour sièger les villes."
+    }
+  }
+]
